@@ -4,7 +4,14 @@
   "description": "A library to format dates, track countdowns, and calculate durations.",
   "main": "dist/index.js",
   "type": "module",
-  "author": "Your Name",
+  "author": {
+    "name": "Zayn Miraj",
+    "email": "zaynmiraj",
+    "url": "https://zaynmiraj.com",
+    "github": "https://github.com/zaynmiraj",
+    "npm": "https://npmjs.com/zaynmiraj",
+    "organization": "NimCloud Systems"
+  },
   "scripts": {
     "build": "babel src -d dist",
     "test": "echo \"No tests specified\" && exit 0"
