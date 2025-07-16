@@ -1,0 +1,42 @@
+{
+  "name": "datetime-fcs",
+  "version": "1.0.0",
+  "description": "A library to format dates, track countdowns, and calculate durations.",
+  "main": "dist/index.js",
+  "type": "module",
+  "author": "Your Name",
+  "scripts": {
+    "build": "babel src -d dist",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "dependencies": {
+    "date-fns": "^4.1.0"
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.28.0",
+    "@babel/preset-env": "^7.28.0"
+  },
+  "keywords": [
+    "datetime",
+    "countdown",
+    "duration",
+    "react",
+    "vue",
+    "nextjs",
+    "datetime-fcs",
+    "react-native-datetime",
+    "date-fns",
+    "zaynmiraj",
+    "nimcloudsystems"
+  ],
+  "license": "MIT",
+  "repository": {
+  "type": "git",
+  "url": "git+https://github.com/zaynmiraj/datetime-fcs.git"
+},
+"bugs": {
+  "url": "https://github.com/zaynmiraj/datetime-fcs/issues"
+},
+"homepage": "https://github.com/zaynmiraj/datetime-fcs#readme"
+
+}
