@@ -6,14 +6,15 @@
   "type": "module",
   "author": {
     "name": "Zayn Miraj",
-    "email": "zaynmiraj",
+    "email": "zayn.miraj@gmail.com",
     "url": "https://zaynmiraj.com",
     "github": "https://github.com/zaynmiraj",
-    "npm": "https://npmjs.com/zaynmiraj",
-    "organization": "NimCloud Systems"
+    "npm": "https://npmjs.com/~zaynmiraj",
+    "organization": "NimCloud Systems",
+    "organization website": "https://nimcloudsystems.com"
   },
   "scripts": {
-    "build": "babel src -d dist",
+    "build": "node init && babel src -d dist",
     "test": "echo \"No tests specified\" && exit 0"
   },
   "dependencies": {
@@ -34,16 +35,30 @@
     "react-native-datetime",
     "date-fns",
     "zaynmiraj",
-    "nimcloudsystems"
+    "nimcloudsystems",
+    "ZaYn Miraj",
+    "React Native Datetime",
+    "React Native Datetime Picker",
+    "React Native countdown",
+    "React Native duration",
+    "React Native date-fns",
+    "React Native datetime-fcs",
+    "React Native countdown-fcs",
+    "React datetime-fcs",
+    "React duration-fcs",
+    "React countdown-fcs",
+    "NimCloud",
+    "Datetime npm",
+    "Countdown npm",
+    "Duration npm"
   ],
   "license": "MIT",
   "repository": {
-  "type": "git",
-  "url": "git+https://github.com/zaynmiraj/datetime-fcs.git"
-},
-"bugs": {
-  "url": "https://github.com/zaynmiraj/datetime-fcs/issues"
-},
-"homepage": "https://github.com/zaynmiraj/datetime-fcs#readme"
-
+    "type": "git",
+    "url": "git+https://github.com/zaynmiraj/datetime-fcs.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zaynmiraj/datetime-fcs/issues"
+  },
+  "homepage": "https://github.com/zaynmiraj/datetime-fcs#readme"
 }
