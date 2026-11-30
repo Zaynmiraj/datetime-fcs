@@ -14,7 +14,7 @@
     "organization website": "https://nimcloudsystems.com"
   },
   "scripts": {
-    "build": "babel src -d dist",
+    "build": "node init && babel src -d dist",
     "test": "echo \"No tests specified\" && exit 0"
   },
   "dependencies": {
